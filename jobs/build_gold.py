@@ -24,8 +24,8 @@ def build_daily(trips: DataFrame) -> DataFrame:
     return (trips
             .groupBy("pickup_date")
             .agg(F.count("*").alias("trips"),
-                 F.round(F.sum("total_amount"), 2).alias("revenue"),
-                 F.round(F.avg("total_amount"), 2).alias("avg_check"),
+                 F.sum("total_amount").cast("decimal(14,2)").alias("revenue"),
+                 F.avg("total_amount").cast("decimal(10,2)").alias("avg_check"),
                  F.round(F.avg("duration_min"), 1).alias("avg_duration_min"),
                  # среднее только по поездкам с известной дистанцией
                  F.round(F.avg(F.when(F.col("has_distance"), F.col("trip_distance"))), 2)
@@ -42,7 +42,7 @@ def build_hourly(trips: DataFrame) -> DataFrame:
             .groupBy("pickup_dow", "day_name", "pickup_hour")
             .agg(F.count("*").alias("trips"),
                  F.round(F.avg("duration_min"), 1).alias("avg_duration_min"),
-                 F.round(F.avg("total_amount"), 2).alias("avg_check"))
+                 F.avg("total_amount").cast("decimal(10,2)").alias("avg_check"))
             .orderBy("pickup_dow", "pickup_hour"))
 
 # Витрина 3: статистика по районам (JOIN)
@@ -54,8 +54,8 @@ def build_zones(trips: DataFrame, zones: DataFrame) -> DataFrame:
     return (enriched
             .groupBy("borough", "zone")
             .agg(F.count("*").alias("trips"),
-                 F.round(F.sum("total_amount"), 2).alias("revenue"),
-                 F.round(F.avg("total_amount"), 2).alias("avg_check"),
+                 F.sum("total_amount").cast("decimal(14,2)").alias("revenue"),
+                 F.avg("total_amount").cast("decimal(10,2)").alias("avg_check"),
                  F.round(F.avg("duration_min"), 1).alias("avg_duration_min"))
             .orderBy(F.desc("trips")))
 
@@ -66,9 +66,9 @@ def build_tips(trips: DataFrame) -> DataFrame:
     return (card
             .groupBy("pickup_hour")
             .agg(F.count("*").alias("card_trips"),
-                 F.round(F.avg("tip_amount"), 2).alias("avg_tip"),
-                 F.round(F.avg(F.col("tip_amount") / F.col("fare_amount")) * 100, 1)
-                  .alias("avg_tip_pct"),
+                 F.avg("tip_amount").cast("decimal(10,2)").alias("avg_tip"),
+                 F.round(F.sum("tip_amount") / F.sum("fare_amount") * 100, 1)
+                  .alias("tip_pct"),
                  F.round(F.avg((F.col("tip_amount") > 0).cast("int")) * 100, 1)
                   .alias("with_tip_pct"))
             .orderBy("pickup_hour"))
