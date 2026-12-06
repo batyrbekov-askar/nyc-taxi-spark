@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="900" height="420" rx="16" fill="#0f172a"/>
+<text x="32" y="46" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e2e8f0">Performance experiments · best of 3 runs (seconds)</text>
+<text x="32" y="74" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">Optimized variant vs baseline on the same 4-core Docker cluster</text>
+<text x="176" y="140" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Join 9.4M × 265</text>
+<text x="176" y="160" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#facc15">2.6× faster</text>
+<rect x="190" y="116" width="193.7" height="26" rx="5" fill="#facc15"/>
+<text x="393.7" y="134" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e2e8f0">broadcast: 0.83 s</text>
+<rect x="190" y="150" width="497.0" height="26" rx="5" fill="#64748b"/>
+<text x="697.0" y="168" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e2e8f0">sort-merge: 2.13 s</text>
+<text x="176" y="235" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">4 aggregations</text>
+<text x="176" y="255" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#facc15">~20% faster</text>
+<rect x="190" y="211" width="275.3" height="26" rx="5" fill="#facc15"/>
+<text x="475.3" y="229" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e2e8f0">cache: 1.18 s</text>
+<rect x="190" y="245" width="340.7" height="26" rx="5" fill="#64748b"/>
+<text x="540.7" y="263" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e2e8f0">no cache: 1.46 s</text>
+<text x="176" y="330" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">groupBy by zone</text>
+<text x="176" y="350" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#facc15">3× faster</text>
+<rect x="190" y="306" width="70.0" height="26" rx="5" fill="#facc15"/>
+<text x="270.0" y="324" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e2e8f0">AQE on: 0.30 s</text>
+<rect x="190" y="340" width="212.3" height="26" rx="5" fill="#64748b"/>
+<text x="412.3" y="358" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e2e8f0">AQE off: 0.91 s</text>
+</svg>

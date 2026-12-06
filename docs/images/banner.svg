@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient><clipPath id="clip"><rect width="1200" height="320" rx="18"/></clipPath><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<g clip-path="url(#clip)"><rect width="1200" height="320" fill="url(#bg)"/>
+<rect x="0" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="0" y="310" width="30" height="10" fill="#111827"/>
+<rect x="30" y="0" width="30" height="10" fill="#111827"/>
+<rect x="30" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="60" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="60" y="310" width="30" height="10" fill="#111827"/>
+<rect x="90" y="0" width="30" height="10" fill="#111827"/>
+<rect x="90" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="120" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="120" y="310" width="30" height="10" fill="#111827"/>
+<rect x="150" y="0" width="30" height="10" fill="#111827"/>
+<rect x="150" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="180" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="180" y="310" width="30" height="10" fill="#111827"/>
+<rect x="210" y="0" width="30" height="10" fill="#111827"/>
+<rect x="210" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="240" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="240" y="310" width="30" height="10" fill="#111827"/>
+<rect x="270" y="0" width="30" height="10" fill="#111827"/>
+<rect x="270" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="300" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="300" y="310" width="30" height="10" fill="#111827"/>
+<rect x="330" y="0" width="30" height="10" fill="#111827"/>
+<rect x="330" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="360" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="360" y="310" width="30" height="10" fill="#111827"/>
+<rect x="390" y="0" width="30" height="10" fill="#111827"/>
+<rect x="390" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="420" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="420" y="310" width="30" height="10" fill="#111827"/>
+<rect x="450" y="0" width="30" height="10" fill="#111827"/>
+<rect x="450" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="480" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="480" y="310" width="30" height="10" fill="#111827"/>
+<rect x="510" y="0" width="30" height="10" fill="#111827"/>
+<rect x="510" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="540" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="540" y="310" width="30" height="10" fill="#111827"/>
+<rect x="570" y="0" width="30" height="10" fill="#111827"/>
+<rect x="570" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="600" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="600" y="310" width="30" height="10" fill="#111827"/>
+<rect x="630" y="0" width="30" height="10" fill="#111827"/>
+<rect x="630" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="660" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="660" y="310" width="30" height="10" fill="#111827"/>
+<rect x="690" y="0" width="30" height="10" fill="#111827"/>
+<rect x="690" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="720" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="720" y="310" width="30" height="10" fill="#111827"/>
+<rect x="750" y="0" width="30" height="10" fill="#111827"/>
+<rect x="750" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="780" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="780" y="310" width="30" height="10" fill="#111827"/>
+<rect x="810" y="0" width="30" height="10" fill="#111827"/>
+<rect x="810" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="840" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="840" y="310" width="30" height="10" fill="#111827"/>
+<rect x="870" y="0" width="30" height="10" fill="#111827"/>
+<rect x="870" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="900" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="900" y="310" width="30" height="10" fill="#111827"/>
+<rect x="930" y="0" width="30" height="10" fill="#111827"/>
+<rect x="930" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="960" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="960" y="310" width="30" height="10" fill="#111827"/>
+<rect x="990" y="0" width="30" height="10" fill="#111827"/>
+<rect x="990" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="1020" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="1020" y="310" width="30" height="10" fill="#111827"/>
+<rect x="1050" y="0" width="30" height="10" fill="#111827"/>
+<rect x="1050" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="1080" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="1080" y="310" width="30" height="10" fill="#111827"/>
+<rect x="1110" y="0" width="30" height="10" fill="#111827"/>
+<rect x="1110" y="310" width="30" height="10" fill="#facc15"/>
+<rect x="1140" y="0" width="30" height="10" fill="#facc15"/>
+<rect x="1140" y="310" width="30" height="10" fill="#111827"/>
+<rect x="1170" y="0" width="30" height="10" fill="#111827"/>
+<rect x="1170" y="310" width="30" height="10" fill="#facc15"/>
+</g>
+<text x="600.0" y="80" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#e2e8f0">NYC Taxi Pipeline on <tspan fill="#f97316">Apache Spark</tspan></text>
+<text x="600.0" y="120" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#94a3b8">Spark 4 · PySpark · Spark Connect · Docker · Parquet · Medallion architecture</text>
+<rect x="135.0" y="170" width="250" height="96" rx="14" fill="#1e293b" stroke="#b45309" stroke-width="2.5"/>
+<rect x="135.0" y="170" width="10" height="96" rx="5" fill="#b45309"/>
+<text x="265.0" y="212" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#b45309">RAW</text>
+<text x="265.0" y="242" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#e2e8f0">9,554,778 trips</text>
+<line x1="397.0" y1="218.0" x2="463.0" y2="218.0" stroke="#94a3b8" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="475.0" y="170" width="250" height="96" rx="14" fill="#1e293b" stroke="#94a3b8" stroke-width="2.5"/>
+<rect x="475.0" y="170" width="10" height="96" rx="5" fill="#94a3b8"/>
+<text x="605.0" y="212" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#94a3b8">SILVER</text>
+<text x="605.0" y="242" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#e2e8f0">9,409,331 trips</text>
+<line x1="737.0" y1="218.0" x2="803.0" y2="218.0" stroke="#94a3b8" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="815.0" y="170" width="250" height="96" rx="14" fill="#1e293b" stroke="#facc15" stroke-width="2.5"/>
+<rect x="815.0" y="170" width="10" height="96" rx="5" fill="#facc15"/>
+<text x="945.0" y="212" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#facc15">GOLD</text>
+<text x="945.0" y="242" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#e2e8f0">4 analytics marts</text>
+<text x="430.0" y="206.0" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">clean_trips</text>
+<text x="770.0" y="206.0" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">build_gold</text>
+</svg>

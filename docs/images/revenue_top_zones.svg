@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440">
+<rect width="900" height="440" rx="16" fill="#0f172a"/>
+<text x="32" y="46" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e2e8f0">Top-5 pickup zones by revenue · Q1 2024</text>
+<text x="32" y="74" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">Airports: 7.4% of trips, but more revenue than the top Manhattan zones combined</text>
+<text x="236" y="134" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#e2e8f0">JFK Airport</text>
+<rect x="250" y="116" width="482.9" height="30" rx="6" fill="#facc15"/>
+<text x="742.9" y="130" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">$33.8M</text>
+<text x="742.9" y="147" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">416K trips</text>
+<text x="236" y="186" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#e2e8f0">LaGuardia Airport</text>
+<rect x="250" y="168" width="268.6" height="30" rx="6" fill="#facc15"/>
+<text x="528.6" y="182" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">$18.8M</text>
+<text x="528.6" y="199" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">281K trips</text>
+<text x="236" y="238" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#e2e8f0">Midtown Center</text>
+<rect x="250" y="220" width="156.0" height="30" rx="6" fill="#60a5fa"/>
+<text x="416.0" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">$10.9M</text>
+<text x="416.0" y="251" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">448K trips</text>
+<text x="236" y="290" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#e2e8f0">Times Sq/Theatre District</text>
+<rect x="250" y="272" width="127.9" height="30" rx="6" fill="#60a5fa"/>
+<text x="387.9" y="286" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">$8.9M</text>
+<text x="387.9" y="303" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">325K trips</text>
+<text x="236" y="342" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#e2e8f0">Upper East Side South</text>
+<rect x="250" y="324" width="125.1" height="30" rx="6" fill="#60a5fa"/>
+<text x="385.1" y="338" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">$8.8M</text>
+<text x="385.1" y="355" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">434K trips</text>
+<rect x="250" y="402" width="14" height="14" rx="3" fill="#facc15"/>
+<text x="272" y="414" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Airport</text>
+<rect x="350" y="402" width="14" height="14" rx="3" fill="#60a5fa"/>
+<text x="372" y="414" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Manhattan</text>
+</svg>
