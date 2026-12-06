@@ -47,3 +47,10 @@ def trip_url(month: str) -> str:
 
 
 ZONES_URL = f"{BASE_URL}/misc/taxi_zone_lookup.csv"
+
+# ── Правила очистки (обоснование — в docs/data_profiling.md) ──
+PERIOD_START = "2024-01-01"      # включительно
+PERIOD_END = "2024-04-01"        # не включительно
+MAX_DURATION_MIN = 6 * 60        # поездка не дольше 6 часов
+MAX_FARE = 500                   # тариф не больше $500
+MAX_DISTANCE = 100               # не больше 100 миль
