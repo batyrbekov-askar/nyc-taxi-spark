@@ -1,0 +1,54 @@
+x-spark: &spark
+  image: apache/spark:4.0.2-python3
+  volumes:
+    - ./data:/data
+    - ./jobs:/opt/spark/jobs
+  environment: &env
+    SPARK_NO_DAEMONIZE: "true"
+    SPARK_WORKER_DIR: /tmp/spark-work
+    SPARK_DAEMON_MEMORY: 512m        # память самих процессов master/worker
+
+services:
+  spark-master:
+    <<: *spark
+    container_name: spark-master
+    hostname: spark-master
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master
+    ports: ["8080:8080", "7077:7077", "4040:4040"]
+
+  spark-worker-1:
+    <<: *spark
+    container_name: spark-worker-1
+    hostname: spark-worker-1
+    depends_on: [spark-master]
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
+    environment:
+      <<: *env
+      SPARK_WORKER_CORES: 2
+      SPARK_WORKER_MEMORY: 1500m
+    ports: ["8081:8081"]
+
+  spark-worker-2:
+    <<: *spark
+    container_name: spark-worker-2
+    hostname: spark-worker-2
+    depends_on: [spark-master]
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077 --webui-port 8082
+    environment:
+      <<: *env
+      SPARK_WORKER_CORES: 2
+      SPARK_WORKER_MEMORY: 1500m
+    ports: ["8082:8082"]
+
+  spark-connect:
+    <<: *spark
+    container_name: spark-connect
+    hostname: spark-connect
+    depends_on: [spark-master]
+    command: >
+      /opt/spark/sbin/start-connect-server.sh
+      --master spark://spark-master:7077
+      --driver-memory 1g
+      --conf spark.executor.memory=1g
+      --conf spark.executor.cores=2
+    ports: ["15002:15002", "4041:4040"]
