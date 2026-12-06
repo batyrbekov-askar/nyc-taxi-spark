@@ -2,6 +2,7 @@ import pyspark.sql.functions as F
 
 from config import (MAX_DISTANCE, MAX_DURATION_MIN, MAX_FARE, PERIOD_END, PERIOD_START,
                     RAW_TRIPS, SILVER_TRIPS, spark_path)
+from common.readers import read_silver_trips
 from common.spark_session import get_spark
 
 # Единый стиль имён колонок: snake_case, без префикса tpep_
@@ -69,7 +70,7 @@ silver \
     .parquet(spark_path(SILVER_TRIPS))
 
 # 6. Проверка результата
-result = spark.read.parquet(spark_path(SILVER_TRIPS))
+result = read_silver_trips(spark)
 
 raw_count = raw.count()
 silver_count = result.count()

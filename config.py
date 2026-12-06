@@ -17,6 +17,9 @@ RAW_ZONES = "raw/zones"
 SILVER_TRIPS = "silver/trips"
 GOLD_DIR = "gold"
 
+# Схемы входных данных
+ZONES_SCHEMA = "location_id INT, borough STRING, zone STRING, service_zone STRING"
+
 # Пути на компьютере (Windows) — для скачивания
 PROJECT_ROOT = Path(__file__).resolve().parent
 LOCAL_DATA_DIR = PROJECT_ROOT / "data"

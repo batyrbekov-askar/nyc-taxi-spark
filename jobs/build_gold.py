@@ -2,11 +2,9 @@ import pyspark.sql.functions as F
 from pyspark.sql import DataFrame
 
 from config import (CARD_PAYMENT, GOLD_DAILY, GOLD_HOURLY, GOLD_TIPS, GOLD_ZONES,
-                    RAW_ZONES, SILVER_TRIPS, spark_path)
+                    spark_path)
+from common.readers import read_silver_trips, read_zones
 from common.spark_session import get_spark
-
-# Явная схема справочника: без inferSchema и лишнего прохода по файлу
-ZONES_SCHEMA = "location_id INT, borough STRING, zone STRING, service_zone STRING"
 
 def write_gold(df: DataFrame, relative_path: str) -> None:
     """
@@ -76,11 +74,8 @@ def build_tips(trips: DataFrame) -> DataFrame:
 # запускаем
 spark = get_spark()
 
-trips = spark.read.parquet(spark_path(SILVER_TRIPS))
-zones = (spark.read
-         .option("header", True)
-         .schema(ZONES_SCHEMA)
-         .csv(spark_path(RAW_ZONES)))
+trips = read_silver_trips(spark)
+zones = read_zones(spark)
 
 marts = {
     GOLD_DAILY: build_daily(trips),
