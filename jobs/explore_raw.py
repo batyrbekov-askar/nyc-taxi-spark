@@ -1,6 +1,6 @@
 import pyspark.sql.functions as F
 from config import RAW_TRIPS, RAW_ZONES, spark_path
-from jobs.spark_session import get_spark
+from common.spark_session import get_spark
 
 spark = get_spark()
 

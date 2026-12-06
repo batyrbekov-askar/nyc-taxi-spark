@@ -2,7 +2,7 @@ import pyspark.sql.functions as F
 
 from config import (MAX_DISTANCE, MAX_DURATION_MIN, MAX_FARE, PERIOD_END, PERIOD_START,
                     RAW_TRIPS, SILVER_TRIPS, spark_path)
-from jobs.spark_session import get_spark
+from common.spark_session import get_spark
 
 # Единый стиль имён колонок: snake_case, без префикса tpep_
 RENAME = {
@@ -17,16 +17,6 @@ RENAME = {
 
 spark = get_spark()
 
-# просто, чтобы видеть прогресс
-def show_progress(stages, inflight_tasks, operation_id, done, **kwargs):
-    if stages:
-        total = sum(s.num_tasks for s in stages)
-        completed = sum(s.num_completed_tasks for s in stages)
-        print(f"\r  задачи: {completed}/{total}, выполняется: {inflight_tasks}", end="")
-    if done:
-        print("  ✓ готово")
-
-spark.registerProgressHandler(show_progress)
 
 # 1. Чтение сырых данных
 raw = spark.read.parquet(spark_path(RAW_TRIPS))
